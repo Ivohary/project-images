@@ -1,0 +1,294 @@
+here i am currently pretending to keep working, the sound of my hands typeing on the keyboard sounds just like how i prompt on claude. i even act like i am thinking in between the lines, changing tabs, acting like i am coding and pasting stuff. i cant wait for fifteen minutes to be down and start packing, as if i wasnt already packing in my mind for fifteen minutes. just scratched my head like a monkey who thinks all the time and has nothing else to think about except thoughts. there you go, feed me some scrolling up and down like i was checking my code, but this is a todo list. i can't believe that was only two minutes. if my claude wasnt blocked i'd still be super productive right now. i should change my hours to my claude trial hours. that would be fairs. im so lazy to actually use my brain and type for just thirteen minutes. i just think about how comfortable my bed must be right now. i cant wait to go home im not even kidding. i just lowered my brightness because this is starting to look like every thing but a code. five minutes down, why is time passing so slowly when you are actually waiting for it. now that i think about it, i am in the lowest state of flow from 6:30 am to 9:30. then im starting to know what im doing. then i get low again at 1pm, and peak between 2:30 and 4pm. should i pay for claude ? seven minutes down. half way. Im so not lowkey right now. only 3 minutes to go, i dont know how to act anymore.
+
+Nsprtn prtfl
+Inspiring portfolio
+Adil Iqbal
+Bruno Simon
+Lynn fisher
+Brittany Chiang
+Josh Comeau
+Lee robinson
+Daniel spatzek
+Tobias van Schneider
+
+- For this 2026
+- About me
+    - 18yo
+    - Madagascar, Antananarivo
+    - France, Lyon 
+    - Informatic
+- Academic and journey
+    - Elementary school = dentist or doctor
+    - Middle school = generalist and neurologist surgeon
+    - High school = architect, environmental engineer  
+    - ITU = web developper, graphic designer
+    - ECE = web developper, app developper, data analyst, AI developper, software engineer, Embedded Systems developper or engineer
+- School projects
+    - Qwirkle C
+    - Haircare web
+    - Crm
+- Mini projects
+    - Internship
+        - Assigned :
+            - Introduction to javascript :
+                - Todoapp
+                - User form app with error handling and local storage
+            - Introduction to restAPI :
+                - user http method tester with jsonplaceholder
+                - Back end api example
+            - Introduction to react :
+                - User form app with instant error handling
+            - Project :
+                - E-learning plateform
+        - Introduction to vibe coding :
+            - App :
+                - Chat simulator java
+                - Maze java
+                - Minesweeper java
+                - Snakegame java
+                - Secret riddle java
+                - Timer countdown java
+                - Transportation game C
+                - Mood tracker  React
+
+            - Web html :
+                    - Hamilton quiz php
+                    - Spanish e-learning php
+                    - Coin quest game js
+                    - Social blog js, jsonplaceholder 
+                    - Cat fact js, catfatninja
+        - Side ideas :
+            - WEB 
+                - Password game + inspirational landing page 
+                - API :
+                    - myOwnMarvelous
+                    - Quotes blog
+                    - Recipes website
+            - APP :
+                - Simple calculator React
+                - Simple whack a mole game React
+                - Simple typerace game React
+- Tools :
+    - Terminal commands, google workspace
+    -  cursor, antigravity, uxpilot, chatgpt, Claude, gemini, wordpress
+    - Node, express, next, react, supabase, mongoDB, tailwind
+    - VScode, bootstrap, phpmyadmin, wamp/xamp/mamp, github and git commands
+    - C, HTML, CSS, PHP, MySQL, Java, js, jsx, ts, tsx, python
+- Soft skills :
+        - Using AI : prompting //details
+        - Creativity : 
+            - Side quest :
+                - first year of design 
+                - Flaticon, slidesgo, slidecarnival, canva, gamma, chat.z.ai, notebooklm
+                - Adobe suite
+                - Capcut, picsart, bazaart, hypic, dazz cam
+                - Graphic design, digital art, sketching
+        - Autonomy : w3schools, geekforgeeks, documentation installations and setups //details
+        - Quick to understand new notions
+        - Result oriented when task assigned
+        - Comfortable speaking up : asking questions, asking for help
+
+
+# Internship Projects — Create, Install & Launch Reference
+
+---
+
+## Assigned Projects
+
+### Introduction to JavaScript
+
+**Todo App**
+- **Language:** Vanilla JavaScript
+- **Create:** `mkdir todo-app && cd todo-app && touch index.html style.css script.js` — no scaffolding tool needed for plain HTML/CSS/JS
+- **Install:** None (unless you added npm packages later — check for `package.json`)
+- **Launch:** Open `index.html` in browser, or `npx serve .`
+
+**User Form App (error handling + localStorage)**
+- **Language:** Vanilla JavaScript
+- **Create:** Same as above — `mkdir user-form-app && cd user-form-app && touch index.html style.css script.js`. If you used Vite as a dev server: `npm create vite@latest user-form-app -- --template vanilla`
+- **Install:** None, or `npm install` if Vite-based
+- **Launch:** Open `index.html`, or `npm run dev` if Vite-based
+
+### Introduction to REST API
+
+**User HTTP Method Tester (JSONPlaceholder)**
+- **Language:** JavaScript
+- **Create:** `mkdir http-method-tester && cd http-method-tester && touch index.html script.js` — this is a client calling `fetch()` against `jsonplaceholder.typicode.com`, no backend of your own needed
+- **Install:** None
+- **Launch:** Open `index.html` in browser or `npx serve .`
+
+**Backend API Example**
+- **Language:** Node.js (Express, most likely)
+- **Create:**
+  ```
+  mkdir backend-api-example && cd backend-api-example
+  npm init -y
+  npm install express
+  ```
+  Then create `server.js` as your entry point.
+- **Install:** `npm install`
+- **Launch:** `node server.js`, or add `"dev": "node server.js"` to `package.json` scripts and run `npm run dev` (use `nodemon` instead of `node` for auto-reload: `npm install -D nodemon`, script: `"dev": "nodemon server.js"`)
+
+### Introduction to React
+
+**User Form App (instant error handling)**
+- **Language:** React
+- **Create (Vite — recommended, faster):**
+  ```
+  npm create vite@latest user-form-react -- --template react
+  cd user-form-react
+  npm install
+  ```
+  Or with TypeScript: `--template react-ts`
+- **Create (Create React App — older, what you may have used in training):**
+  ```
+  npx create-react-app user-form-react
+  ```
+- **Install:** `npm install` (done automatically by the create commands above)
+- **Launch:** `npm run dev` (Vite) or `npm start` (CRA)
+
+### Main Project
+
+**E-learning Platform (Smartelia School)**
+- **Language:** Next.js (App Router) + TypeScript + Tailwind + Supabase
+- **Create:**
+  ```
+  npx create-next-app@latest smartelia-school
+  ```
+  When prompted, choose: TypeScript = Yes, Tailwind CSS = Yes, App Router = Yes, ESLint = Yes (your call on `src/` directory and import alias).
+- **Install:** `npm install`, then add your extra deps: `npm install @supabase/supabase-js next-auth`
+- **Launch:** `npm run dev` — needs `.env.local` with Supabase URL/anon key and NextAuth secret configured first
+
+---
+
+## Vibe Coding Practice
+
+### Desktop Apps (Java)
+
+**Chat Simulator / Maze / Minesweeper / Snake Game / Secret Riddle / Timer Countdown**
+- **Language:** Java
+- **Create (simple, no build tool):**
+  ```
+  mkdir project-name && cd project-name
+  touch Main.java
+  ```
+- **Create (Maven, if you want dependency management/structure):**
+  ```
+  mvn archetype:generate -DgroupId=com.myapp -DartifactId=project-name -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+  ```
+- **Install:** JDK 17+ (`java -version` to check)
+- **Launch:**
+  - Plain: `javac Main.java && java Main`
+  - Maven: `mvn compile exec:java -Dexec.mainClass="com.myapp.Main"`
+
+### Desktop App (C)
+
+**Transportation Game**
+- **Language:** C
+- **Create:** `mkdir transportation-game && cd transportation-game && touch main.c`
+- **Install:** GCC (`gcc --version` to check; `build-essential` on Ubuntu)
+- **Launch:** `gcc main.c -o transportation_game && ./transportation_game`
+
+### Desktop App (React)
+
+**Mood Tracker**
+- **Language:** React
+- **Create:** `npm create vite@latest mood-tracker -- --template react`
+- **Install:** `npm install`
+- **Launch:** `npm run dev`
+
+### Web (HTML/PHP/JS)
+
+**Hamilton Quiz**
+- **Language:** PHP
+- **Create:** `mkdir hamilton-quiz && cd hamilton-quiz && touch index.php` — no scaffolding tool for plain PHP
+- **Install:** PHP 8.x (`php -v` to check)
+- **Launch:** `php -S localhost:8000` then open `http://localhost:8000`
+
+**Spanish E-learning**
+- **Language:** PHP
+- **Create:** Same as above. If it uses a database, also create your schema (`.sql` file) and set up MySQL/MariaDB.
+- **Install:** PHP, plus MySQL/MariaDB if it persists data. Easiest local setup: install XAMPP/MAMP which bundles Apache+PHP+MySQL.
+- **Launch:** `php -S localhost:8000`, or drop the project into XAMPP's `htdocs` folder and start Apache from the XAMPP control panel
+
+**Coin Quest Game**
+- **Language:** JavaScript
+- **Create:** `mkdir coin-quest && cd coin-quest && touch index.html style.css script.js`
+- **Install:** None
+- **Launch:** Open `index.html` or `npx serve .`
+
+**Social Blog (JSONPlaceholder)**
+- **Language:** JavaScript
+- **Create:** `mkdir social-blog && cd social-blog && touch index.html style.css script.js`
+- **Install:** None
+- **Launch:** Open `index.html` or `npx serve .`
+
+**Cat Fact (catfact.ninja)**
+- **Language:** JavaScript
+- **Create:** `mkdir cat-fact && cd cat-fact && touch index.html style.css script.js`
+- **Install:** None
+- **Launch:** Open `index.html`
+
+---
+
+## Side Ideas
+
+**Password Game + Inspirational Landing Page**
+- **Language:** HTML/CSS/JavaScript
+- **Create:** `mkdir password-game && cd password-game && touch index.html style.css script.js`
+- **Install:** None
+- **Launch:** Open `index.html`
+
+**myOwnMarvelous (Marvel API)**
+- **Language:** JavaScript
+- **Create:** Plain: `mkdir my-own-marvelous && cd my-own-marvelous && touch index.html script.js`. With Vite: `npm create vite@latest my-own-marvelous -- --template vanilla`
+- **Install:** `npm install` if Vite-based. Sign up at developer.marvel.com for a public + private API key.
+- **Launch:** Open `index.html` or `npm run dev`
+
+**Quotes Blog**
+- **Language:** JavaScript
+- **Create:** `mkdir quotes-blog && cd quotes-blog && touch index.html script.js` (or Vite scaffold if you used a framework)
+- **Install:** None, or `npm install`
+- **Launch:** Open `index.html` or `npm run dev`
+
+**Recipes Website**
+- **Language:** JavaScript (likely calling Spoonacular or TheMealDB)
+- **Create:** `mkdir recipes-website && cd recipes-website && touch index.html script.js`
+- **Install:** None (or `npm install` if bundler used); API key in code/`.env` if the API requires one
+- **Launch:** Open `index.html` or `npm run dev`
+
+**Simple Calculator (React)**
+- **Language:** React
+- **Create:** `npm create vite@latest simple-calculator -- --template react`
+- **Install:** `npm install`
+- **Launch:** `npm run dev`
+
+**Whack-a-Mole (React)**
+- **Language:** React
+- **Create:** `npm create vite@latest whack-a-mole -- --template react`
+- **Install:** `npm install`
+- **Launch:** `npm run dev`
+
+**TypeRace (React)**
+- **Language:** React
+- **Create:** `npm create vite@latest typerace -- --template react`
+- **Install:** `npm install`
+- **Launch:** `npm run dev`
+
+---
+
+## Quick Reference: Create / Install / Launch by Stack
+
+| Stack | Create | Install | Launch |
+|---|---|---|---|
+| Vanilla HTML/JS | `mkdir app && touch index.html script.js` | none | open `index.html` or `npx serve .` |
+| React (Vite) | `npm create vite@latest app -- --template react` | `npm install` | `npm run dev` |
+| React (CRA) | `npx create-react-app app` | (auto) | `npm start` |
+| Next.js | `npx create-next-app@latest app` | `npm install` | `npm run dev` |
+| Node/Express | `npm init -y && npm install express` | `npm install` | `node server.js` |
+| PHP | `mkdir app && touch index.php` | PHP installed | `php -S localhost:8000` |
+| Java (plain) | `touch Main.java` | JDK | `javac Main.java && java Main` |
+| Java (Maven) | `mvn archetype:generate ...` | JDK + Maven | `mvn compile exec:java` |
+| C | `touch main.c` | GCC | `gcc main.c -o app && ./app` |
+
+**Note on Vite vs Create React App:** CRA is effectively unmaintained at this point — if you're writing this up for your report or starting new React projects going forward, Vite is the current standard (faster, lighter). Worth mentioning in your report if you used CRA for older mini-projects but switched to Vite/Next.js later — shows progression.
